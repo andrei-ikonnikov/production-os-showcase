@@ -51,7 +51,7 @@ moment a version lands. Nothing is a separate app wearing the same login.
 </p>
 
 <p align="center">
-  <img src="assets/preproduction.png" alt="Pre-production readiness checklist for a project" width="820">
+  <img src="assets/preproduction-timeline.png" alt="Pre-production readiness checklist alongside a shoot-day timeline (crew call, camera up, lunch, golden-hour scene)" width="820">
 </p>
 
 <p align="center">
